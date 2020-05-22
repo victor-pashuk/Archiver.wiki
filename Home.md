@@ -1,8 +1,1 @@
-Многопоточный архиватор с использованием базовых примитивов синхронизации
-(Thread, Manual/AutoResetEvent, Monitor, Semaphor, Mutex). 
-Без использования async/await, ThreadPool, BackgroundWorker, TPL.
-
-Параметры программы, имена исходного и результирующего файлов должны задаваться в
-командной строке следующим образом:
-GZipTest.exe compress/decompress [имя исходного файла] [имя результирующего файла]
-В случае успеха программа возвращает 0, при ошибке возвращает 1.
+[Описание проекта](https://drive.google.com/open?id=1emJDAEzHlJVQbgMJO3N7m9zRVPJMBD2x)
